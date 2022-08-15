@@ -85,6 +85,8 @@ TODO
 solid
 ci/cd
 паттерны проектирования
+ Rest api
+
 
 https://roadmap.sh/backend
 https://roadmap.sh/python
