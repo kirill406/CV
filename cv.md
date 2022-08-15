@@ -84,6 +84,7 @@ TODO
 •	
 solid
 ci/cd
+паттерны проектирования
 
 https://roadmap.sh/backend
 https://roadmap.sh/python
