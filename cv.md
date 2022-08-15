@@ -85,3 +85,5 @@ TODO
 solid
 ci/cd
 
+https://roadmap.sh/backend
+https://roadmap.sh/python
